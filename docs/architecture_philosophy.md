@@ -100,7 +100,7 @@ Once a property is named, it feels measurable. Most -ilities lack agreed formal 
 
 ## Glossary
 
-Terms used above; fuller entries in `terms.md`.
+Terms used above; fuller entries in [terms.md](terms.md).
 
 - **Observability (CT).** Internal state reconstructible from outputs under a known model. Captured by the Kalman rank condition in LTI systems.
 - **Controllability (CT).** Any state reachable from any start by admissible inputs. Algebraic dual of observability.

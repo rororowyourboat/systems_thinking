@@ -1,37 +1,55 @@
 # Systems Thinking Notes
 
-A small research notebook on the overlap between systems thinking, software architecture, control theory, and sociotechnical design.
+A small research notebook on systems thinking, software architecture, control theory, and sociotechnical design.
 
-## What’s in here
+## Start here
 
-### Essays and notes
+- [Docs index](docs/index.md)
+- [Diagram index](diagrams.md)
 
-- `coupling.md` — why building is easy, but knowing what to build is hard
-- `architecture_philosophy.md` — the main thesis on views, frameworks, and systems
-- `terms.md` — a cross-disciplinary glossary of system properties
-- `views.md` — a comparative guide to architectural view types
+## Repository layout
 
-### Diagrams
+```text
+.
+├── README.md
+├── diagrams.md
+├── docs/
+│   ├── index.md
+│   ├── architecture_philosophy.md
+│   ├── coupling.md
+│   ├── terms.md
+│   └── views.md
+└── diagrams/
+    ├── abstraction-ladder-property-lifecycle.excalidraw
+    ├── dual-pair-web.excalidraw
+    ├── gds-overlay-grid.excalidraw
+    ├── property-tradeoff-tension-map.excalidraw
+    ├── system-properties-views.excalidraw
+    └── view-coverage-matrix.excalidraw
+```
 
-| File | What it covers |
-|---|---|
-| `system-properties-views.excalidraw` | Property groups mapped to architectural view types |
-| `abstraction-ladder-property-lifecycle.excalidraw` | When properties become decidable across abstraction layers |
-| `view-coverage-matrix.excalidraw` | Coverage of property groups across view types |
-| `dual-pair-web.excalidraw` | Dual relationships and cross-domain cousins |
-| `gds-overlay-grid.excalidraw` | Architectural views overlaid with GDS primitives |
-| `property-tradeoff-tension-map.excalidraw` | Structural tensions and property tradeoffs |
+## Docs
+
+- [architecture_philosophy.md](docs/architecture_philosophy.md) — the main thesis on views, frameworks, and systems
+- [views.md](docs/views.md) — a comparative guide to architectural view types
+- [terms.md](docs/terms.md) — a cross-disciplinary glossary of system properties
+- [coupling.md](docs/coupling.md) — the narrative framing around building and knowing what to build
+
+## Diagrams
+
+- [diagrams.md](diagrams.md) — overview + Mermaid maps
+- The source diagrams live in `diagrams/` as `.excalidraw` files
 
 ## Suggested reading order
 
-1. `architecture_philosophy.md`
-2. `views.md`
-3. `terms.md`
-4. The diagrams, especially `system-properties-views.excalidraw` and `view-coverage-matrix.excalidraw`
-5. `coupling.md` for the more narrative framing
+1. [architecture_philosophy.md](docs/architecture_philosophy.md)
+2. [views.md](docs/views.md)
+3. [terms.md](docs/terms.md)
+4. [diagrams.md](diagrams.md)
+5. [coupling.md](docs/coupling.md)
 
 ## Notes
 
 - The `.excalidraw` files are the source artifacts.
-- Titles inside the diagrams match the file names more closely now.
+- File names now mirror the concepts they contain.
 - This repository is meant to be read as a connected set of ideas rather than isolated documents.
